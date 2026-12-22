@@ -1,2 +1,5 @@
 Learning git rebase
 remote change
+local change
+
+
